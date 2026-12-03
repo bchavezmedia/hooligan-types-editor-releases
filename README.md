@@ -281,6 +281,28 @@ Each of these tabs appears when the mission has the matching files.
     Walking Dead and Neutral. Each shows exactly what it changes before applying.
   - The mod re-reads its files every 30 seconds, so saved changes apply without
     a restart.
+- **Vehicles** (only when the server loads a HooligansExpansion build with
+  crash damage settings): how hard crashes hit each vehicle and the people
+  inside it, saved to `HooligansExpansion\CrashDamage.json` in the profiles
+  folder.
+  - **Minimum for every vehicle:** vehicles that ship with almost no crash
+    damage (some modded cars) are raised to it. 0.058 is a vanilla car.
+  - **Per vehicle:** a class name (suggested from the mission's vehicle events,
+    the vanilla base classes and its types) with its own number, and a note
+    for yourself. Lower is tougher, and the table shows each number as a share
+    of a vanilla car. A base class covers every colour, and the first matching
+    row wins.
+  - The mod re-reads the file every 30 seconds, so saved changes apply to a
+    running server without a restart.
+- **Logs:** the server's log files (script, error, crash, RPT, ADM and mod logs
+  such as LBmaster or ExpansionMod) streamed live, like `Get-Content -Wait`.
+  - Click a log to open a viewer. It follows the newest file of that log, so it
+    carries on by itself after a server restart. ▸ lists the older files.
+  - Open several side by side, filter by text or `/regex/`, show only errors
+    and warnings, and pop any viewer out into its own window (⧉).
+  - Errors and warnings are highlighted. Scrolling up stops following; click
+    the "new lines" button to jump back to the end.
+  - Read-only: nothing is written to the server.
 - **Profiles:** browse and edit the server's profile folder. Files are checked
   for valid syntax before saving.
 - **Files:** open any file in the mission folder in a text editor.
