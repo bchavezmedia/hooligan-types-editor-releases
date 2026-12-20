@@ -225,6 +225,9 @@ Each of these tabs appears when the mission has the matching files.
   the server info page (descriptions, links, settings) and the crafting recipe
   categories. Categories and entries can be added, reordered and removed.
 - **Quests:** quests, NPCs and objectives, with objective locations on a map.
+  **Players** shows each player's saved quest progress: reset a stuck quest,
+  mark one ready to hand in or completed, clear a cooldown, or start a player
+  over. Players must be offline while you change them.
 - **Loadouts:** AI loadouts: clothing slots, weapon attachments, cargo, item
   sets and chances, quantity and health ranges.
 - **AI:** patrols and roaming locations, edited on the map.
